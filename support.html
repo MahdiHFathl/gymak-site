@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الدعم | Gymak — جمك</title>
+<meta name="description" content="تحتاج مساعدة في جمك؟ تواصل معنا أو اطّلع على الأسئلة الشائعة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark">G</span> Gymak <small>جمك</small></a>
+    <div class="nav-links" id="navlinks">
+      <a href="index.html">الرئيسية</a>
+      <a href="features.html">المميزات</a>
+      <a href="support.html">الدعم</a>
+      <a href="privacy.html">الخصوصية</a>
+      <a class="btn btn-primary" href="https://apps.apple.com/app/id6778739284">حمّل التطبيق</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">الدعم</span>
+    <h1 style="margin-top:12px">احنا هنا نساعدك</h1>
+    <p>عندك سؤال أو واجهت مشكلة؟ تواصل معنا وراح نرد عليك بأسرع وقت.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="support-grid">
+      <div class="scard reveal">
+        <div class="fic">✉️</div>
+        <h3>راسلنا بالإيميل</h3>
+        <p>لأي استفسار أو مشكلة أو اقتراح — راسلنا وراح نرجعلك.</p>
+        <a href="mailto:mahdialdinhaider@gmail.com">mahdialdinhaider@gmail.com</a>
+      </div>
+      <div class="scard reveal">
+        <div class="fic">🗑️</div>
+        <h3>حذف الحساب والبيانات</h3>
+        <p>تقدر تطلب حذف حسابك وبياناتك بالكامل عبر مراسلتنا، أو من إعدادات التطبيق.</p>
+        <a href="mailto:mahdialdinhaider@gmail.com?subject=طلب حذف الحساب">اطلب الحذف</a>
+      </div>
+    </div>
+
+    <div class="faq">
+      <h2 style="text-align:center;font-size:1.6rem;margin-bottom:8px">الأسئلة الشائعة</h2>
+      <div class="reveal">
+        <details><summary>هل التطبيق مجاني؟</summary><p>نعم، تقدر تحمّل جمك وتستخدم مميزاته الأساسية مجاناً. قد تظهر إعلانات لدعم استمرار التطبيق.</p></details>
+        <details><summary>ما وصلني رمز التحقّق (OTP) بالإيميل؟</summary><p>تأكّد من مجلد الرسائل غير المرغوب فيها (Spam)، واضغط «إعادة إرسال الرمز». لو استمرّت المشكلة راسلنا.</p></details>
+        <details><summary>كيف أشارك وجبة في المجتمع؟</summary><p>من قسم وجباتك، اختر الوجبة واضغط «مشاركة» — راح تظهر في مجتمع الوجبات ليشوفها الجميع.</p></details>
+        <details><summary>كيف أحذف حسابي؟</summary><p>من إعدادات التطبيق، أو راسلنا على الإيميل وراح نحذف حسابك وكل بياناتك المرتبطة به.</p></details>
+        <details><summary>هل التطبيق متوفّر على أندرويد؟</summary><p>حالياً جمك متوفّر على App Store، ونسخة Google Play قريباً بإذن الله.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="mark">G</span> Gymak <small>جمك</small></a>
+        <p class="desc">تطبيق لياقة وتغذية متكامل — تمرّن، نظّم أكلك، وتابع تقدّمك في مكان واحد.</p>
+      </div>
+      <div><h4>روابط</h4><ul><li><a href="index.html">الرئيسية</a></li><li><a href="features.html">المميزات</a></li><li><a href="support.html">الدعم</a></li></ul></div>
+      <div><h4>قانوني</h4><ul><li><a href="privacy.html">سياسة الخصوصية</a></li><li><a href="terms.html">الشروط والأحكام</a></li></ul></div>
+      <div class="contact"><h4>تواصل</h4><ul><li><a href="mailto:mahdialdinhaider@gmail.com">mahdialdinhaider@gmail.com</a></li><li><a href="https://apps.apple.com/app/id6778739284">App Store</a></li></ul></div>
+    </div>
+    <div class="foot-bottom">© 2026 Gymak — جمك. جميع الحقوق محفوظة.</div>
+  </div>
+</footer>
+
+<script>
+  var mb=document.getElementById('menuBtn'),nl=document.getElementById('navlinks');
+  mb&&mb.addEventListener('click',function(){nl.classList.toggle('open')});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
